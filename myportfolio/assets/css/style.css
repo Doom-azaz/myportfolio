@@ -1221,6 +1221,12 @@ textarea.form-input::-webkit-resizer { display: none; }
 
 .form-btn:disabled:hover::before { background: var(--bg-gradient-jet); }
 
+.resume-download {
+  width: max-content;
+  margin: 0 0 30px auto;
+  padding: 16px 20px;
+}
+
 
 
 
