@@ -591,6 +591,14 @@ main {
   background: var(--bg-gradient-onyx);
   border-radius: 14px;
   box-shadow: var(--shadow-1);
+  overflow: hidden;
+}
+
+.testimonials-avatar-box img {
+  display: block;
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
 }
 
 .testimonials-item-title { margin-bottom: 7px; }
@@ -750,14 +758,14 @@ main {
 
 .clients-item img {
   width: 100%;
-  filter: grayscale(1);
+  aspect-ratio: 2 / 1;
+  object-fit: contain;
+  padding: 5px;
+  border-radius: 14px;
   transition: var(--transition-1);
 }
 
-.clients-item img:hover { filter: grayscale(0); }
-
-
-
+.clients-item img:hover { transform: translateY(-2px); }
 
 
 /*-----------------------------------*\
@@ -1433,7 +1441,10 @@ textarea.form-input::-webkit-resizer { display: none; }
     border-radius: 20px;
   }
 
-  .testimonials-avatar-box img { width: 80px; }
+  .testimonials-avatar-box img {
+    width: 80px;
+    height: 80px;
+  }
 
   .testimonials-item-title {
     margin-bottom: 10px;
@@ -1860,9 +1871,10 @@ textarea.form-input::-webkit-resizer { display: none; }
   .contacts-list { grid-template-columns: 1fr; }
 
   .contact-info :is(.contact-link) {
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
+    display: block;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    word-break: break-word;
   }
 
   .contact-info :is(.contact-link, time, address) {
